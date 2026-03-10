@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects - Naif Mahmud</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .header {
+        text-align: center;
+        padding: 30px 0;
+        color: white;
+      }
+
+      .header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+      }
+
+      .back-link {
+        display: inline-block;
+        background: rgba(255, 255, 255, 0.2);
+        color: white;
+        padding: 12px 25px;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        margin-bottom: 30px;
+        transition: all 0.3s ease;
+        backdrop-filter: blur(10px);
+        border: 2px solid rgba(255, 255, 255, 0.3);
+      }
+
+      .back-link:hover {
+        background: rgba(255, 255, 255, 0.3);
+        transform: translateX(-5px);
+      }
+
+      .projects-container {
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 15px;
+        padding: 40px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        margin-bottom: 30px;
+      }
+
+      .project-item {
+        margin-bottom: 50px;
+        padding: 30px;
+        border-radius: 15px;
+        background: white;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+      }
+
+      .project-item:hover {
+        transform: translateY(-8px);
+      }
+
+      .project-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 25px;
+        flex-wrap: wrap;
+      }
+
+      .project-screenshot {
+        width: 250px;
+        height: 150px;
+        border-radius: 10px;
+        object-fit: cover;
+        margin-right: 30px;
+        border: 3px solid #667eea;
+        box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+      }
+
+      .project-title {
+        flex: 1;
+      }
+
+      .project-title h2 {
+        color: #667eea;
+        font-size: 2rem;
+        margin-bottom: 10px;
+      }
+
+      .project-title .duration {
+        background: #667eea;
+        color: white;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-weight: 600;
+        display: inline-block;
+        margin-bottom: 15px;
+      }
+
+      .project-description {
+        color: #555;
+        font-size: 1.1rem;
+        line-height: 1.7;
+        margin-bottom: 25px;
+      }
+
+      .project-details {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+      }
+
+      .features,
+      .technologies {
+        background: #f8f9ff;
+        padding: 20px;
+        border-radius: 10px;
+        border-left: 4px solid #667eea;
+      }
+
+      .features h3,
+      .technologies h3 {
+        color: #667eea;
+        margin-bottom: 15px;
+        font-size: 1.3rem;
+      }
+
+      .features ul,
+      .technologies ul {
+        padding-left: 20px;
+      }
+
+      .features li,
+      .technologies li {
+        margin-bottom: 10px;
+        color: #555;
+      }
+
+      .technologies .skill-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 15px;
+      }
+
+      .skill-tag {
+        background: #e0e7ff;
+        color: #667eea;
+        padding: 8px 15px;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        font-weight: 500;
+      }
+
+      .project-links {
+        margin-top: 25px;
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+      }
+
+      .project-link {
+        background: #667eea;
+        color: white;
+        padding: 12px 25px;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+      }
+
+      .project-link:hover {
+        background: #5a6fd8;
+        transform: translateY(-2px);
+      }
+
+      .github-link {
+        background: #333;
+      }
+
+      .github-link:hover {
+        background: #222;
+      }
+
+      @media (max-width: 768px) {
+        .project-header {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .project-screenshot {
+          margin: 0 auto 20px;
+        }
+
+        .project-details {
+          grid-template-columns: 1fr;
+          gap: 20px;
+        }
+
+        .project-title h2 {
+          font-size: 1.6rem;
+        }
+
+        .projects-container {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Projects</h1>
+        <a href="../index.html" class="back-link">← Back to Home</a>
+      </div>
+
+      <div class="projects-container">
+        <div class="project-item">
+          <div class="project-header">
+            <img
+              src="https://bd-blood-bank.netlify.app"
+              alt="Blood Donation"
+              class="project-screenshot"
+            />
+            <div class="project-title">
+              <h2>BloodBankBD</h2>
+              <a href="https://bd-blood-bank.netlify.app/">Live link</a>
+              <p class="project-description">
+                The Blood Donation Platform is a full-stack web application
+                designed to simplify and streamline the process of blood
+                donation. It connects donors with recipients while offering
+                role-based dashboards to ensure efficient management by admins
+                and volunteers. The platform promotes social responsibility by
+                making blood donation requests more accessible, organized, and
+                transparent.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-details">
+            <div class="features">
+              <h3>Key Features</h3>
+              <ul>
+                <li>Secure login and registration using Firebase</li>
+                <li>
+                  Role-based access for users, volunteers, and admins
+                </li>
+                <li>
+                  Users can create and manage blood donation requests.Requests are stored and managed in a MongoDB database
+                </li>
+                <li>Admin Dashboard: Full control over users and donation requests</li>
+                <li>Volunteer Dashboard: Assist in managing and coordinating donation activities</li>
+                <li>User Dashboard: Track personal donation requests and activity</li>
+              </ul>
+            </div>
+
+            <div class="technologies">
+              <h3>Technologies Used</h3>
+              <ul>
+                <li>Frontend: React.js with Tailwind CSS</li>
+                <li>Backend: Node.js with Express framework</li>
+                <li>Database: MongoDB</li>
+              </ul>
+              <div class="skill-tags">
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">MongoDB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-links">
+            <a
+              href="https://bd-blood-bank.netlify.app/"
+              class="project-link"
+              >Live Demo</a
+            >
+            <a
+              href="https://github.com/naifmahmud"
+              class="project-link github-link"
+              >GitHub Repository</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="projects-container">
+        <div class="project-item">
+          <div class="project-header">
+            <img
+              src="https://i.ibb.co.com/HTqh6W9V/Local-Food-Lover.png"
+              alt="E-Commerce Platform"
+              class="project-screenshot"
+            />
+            <div class="project-title">
+              <h2>Local Food Lover Network</h2>
+              <a href="https://food-lover-network.netlify.app/">Live link</a>
+              <p class="project-description">
+                Local Food Lover Network is a community-driven platform that
+                connects people who love discovering and sharing unique food
+                experiences from nearby restaurants. Users can explore hidden
+                gems, read and write reviews, save favorites, and support local
+                eateries. The platform promotes authentic dining experiences,
+                cultural appreciation, and stronger local engagement.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-details">
+            <div class="features">
+              <h3>Key Features</h3>
+              <ul>
+                <li>Anyone can view food reviews without logging in</li>
+                <li>
+                  Explore recommendations from different local restaurants
+                </li>
+                <li>
+                  If a non-logged-in user clicks Add Review, they are redirected
+                  to the Login page
+                </li>
+                <li>All review data is stored in a MongoDB database</li>
+                <li>Responsive for all devices</li>
+                <li>User reviews and rating system with moderation tools</li>
+                <li>Advanced search and filtering functionality</li>
+              </ul>
+            </div>
+
+            <div class="technologies">
+              <h3>Technologies Used</h3>
+              <ul>
+                <li>Frontend: React.js with Tailwind CSS</li>
+                <li>Backend: Node.js with Express framework</li>
+                <li>Database: MongoDB</li>
+              </ul>
+              <div class="skill-tags">
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">MongoDB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-links">
+            <a
+              href="https://food-lover-network.netlify.app/"
+              class="project-link"
+              >Live Demo</a
+            >
+            <a
+              href="https://github.com/naifmahmud"
+              class="project-link github-link"
+              >GitHub Repository</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
